@@ -1,6 +1,6 @@
-# 💰 WebApp Finance Tracker
+# WebApp Finance Tracker
 
-## 🧭 Project Description
+## Project Description
 **WebApp Finance Tracker** is a **Python Flask-based web application** designed to record, manage, and monitor personal finances easily and efficiently.  
 The app features a **modern and responsive interface** built with **HTML, CSS, and Bootstrap**, and stores all transaction data **locally in a `data.json` file** — no external database required.
 
@@ -8,7 +8,7 @@ With a simple yet elegant system, users can add, view, and analyze their income 
 
 ---
 
-## 🌟 Key Features
+## Key Features
 - **Quick Transaction Recording**  
   Easily add income and expenses with flexible descriptions and amounts.  
 - **Automatic Financial Summary**  
